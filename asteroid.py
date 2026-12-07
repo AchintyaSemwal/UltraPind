@@ -22,5 +22,5 @@ class Asteroid(CircleShape) :
         angle = uniform(20,50)
         child1 = Asteroid(self.position.x, self.position.y, self.radius - ASTEROID_MIN_RADIUS)
         child2 = Asteroid(self.position.x, self.position.y, self.radius - ASTEROID_MIN_RADIUS)
-        child1.velocity = self.velocity.rotate(angle)
-        child2.velocity = self.velocity.rotate(-angle)
+        child1.velocity = self.velocity.rotate(angle)*1.2
+        child2.velocity = self.velocity.rotate(-angle)*1.2
